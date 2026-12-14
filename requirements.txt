@@ -1,0 +1,7 @@
+# Core analysis libraries (versions match the lab virtual environment)
+pandas==3.0.2
+matplotlib==3.10.8
+scikit-learn==1.8.0
+
+# Notebook runtime
+ipykernel==7.2.0

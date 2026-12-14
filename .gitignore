@@ -1,0 +1,21 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# OS / editor temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+~$*
+
+# Never commit secrets or credentials
+.env
+*.key
+*.pem
